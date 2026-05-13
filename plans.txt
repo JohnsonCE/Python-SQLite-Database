@@ -1,0 +1,6 @@
+Planning to have thetable_logic folder be a package, need to add a __intit__.py file to allow this is occur
+Then planning to use the insert structure from the sqlite website to add rows to the tables within the main file (the inserting data part of the SQLite tutorial, https://www.sqlitetutorial.net/sqlite-python/insert/)
+Then from there I wanted to manipulate the tables with joins and whatnot
+
+
+Thanks
